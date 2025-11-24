@@ -250,7 +250,7 @@ The frontend uses modern UI components built with:
 2. Deploy the `dist` folder to your static hosting service
 3. Configure environment variables for production
 
-## 🛠️ Development
+##  Development
 
 ### Backend Development
 
