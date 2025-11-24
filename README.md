@@ -2,7 +2,7 @@
 
 A modern AI-powered chat application built with **Stream Chat**, **Google Gemini**, and **web search capabilities**. This full-stack application provides an intelligent writing assistant that can help with content creation, research, and real-time collaboration.
 
-## 🚀 Features
+##  Features
 
 - **Real-time Chat**: Powered by [GetStream.io](https://getstream.io) for seamless messaging
 - **AI Writing Assistant**: Google Gemini integration for intelligent content generation
@@ -13,7 +13,7 @@ A modern AI-powered chat application built with **Stream Chat**, **Google Gemini
 - **Secure Authentication**: JWT-based token authentication
 - **Responsive Design**: Mobile-first design with Tailwind CSS
 
-## 🏗️ Architecture
+##  Architecture
 
 ### Backend (`nodejs-ai-assistant/`)
 
@@ -30,7 +30,7 @@ A modern AI-powered chat application built with **Stream Chat**, **Google Gemini
 - **Tailwind CSS** + **shadcn/ui** for modern styling
 - **Vite** for fast development and building
 
-## 📋 Prerequisites
+##  Prerequisites
 
 - Node.js 20 or higher
 - npm or yarn package manager
@@ -38,7 +38,7 @@ A modern AI-powered chat application built with **Stream Chat**, **Google Gemini
 - Google AI Studio (Gemini) API key
 - Tavily API account (for web search)
 
-## 🛠️ Setup Instructions
+##  Setup Instructions
 
 ### 1. Clone the Repository
 
@@ -135,7 +135,7 @@ VITE_BACKEND_URL=http://localhost:3000
 2. Get your API key from the dashboard
 3. Add it to your backend `.env` file
 
-## 🚀 Running the Application
+##  Running the Application
 
 ### Start the Backend Server
 
@@ -189,7 +189,7 @@ graph TD
 - **Custom Fields**: Extended message and user data
 - **Webhooks**: Server-side event handling
 
-## 🤖 AI Agent System
+##  AI Agent System
 
 The application features a sophisticated AI agent management system:
 
@@ -208,7 +208,7 @@ The application features a sophisticated AI agent management system:
 - **Context Awareness**: Maintains conversation context
 - **Customizable Prompts**: Specialized writing assistance
 
-## 🎨 UI Components
+##  UI Components
 
 The frontend uses modern UI components built with:
 
@@ -218,7 +218,7 @@ The frontend uses modern UI components built with:
 - **Lucide React**: Modern icon library
 - **Dark Mode Support**: System preference detection
 
-## 📡 API Endpoints
+##  API Endpoints
 
 ### Backend Routes
 
@@ -228,7 +228,7 @@ The frontend uses modern UI components built with:
 - `GET /agent-status` - Check AI agent status
 - `POST /token` - Generate user authentication tokens
 
-## 🔒 Security Features
+##  Security Features
 
 - **JWT Authentication**: Secure token-based authentication
 - **Environment Variables**: Sensitive data protection
@@ -236,7 +236,7 @@ The frontend uses modern UI components built with:
 - **Token Expiration**: Automatic token refresh system
 - **Input Validation**: Server-side validation for all requests
 
-## 🚀 Deployment
+##  Deployment
 
 ### Backend Deployment
 
@@ -278,7 +278,7 @@ cd react-stream-ai-assistant
 npm run build
 ```
 
-## 📚 Technologies Used
+##  Technologies Used
 
 ### Backend
 
@@ -301,7 +301,7 @@ npm run build
 - **React Hook Form** - Form handling
 - **React Router** - Navigation
 
-## 🤝 Contributing
+##  Contributing
 
 1. Fork the repository
 2. Create a feature branch
@@ -309,11 +309,11 @@ npm run build
 4. Test thoroughly
 5. Submit a pull request
 
-## 📄 License
+##  License
 
 This project is licensed under the MIT License.
 
-## 🆘 Support
+##  Support
 
 For support and questions:
 
@@ -323,4 +323,4 @@ For support and questions:
 
 ---
 
-Built with ❤️ using GetStream.io, Google Gemini, and modern web technologies.
+Built with using GetStream.io, Google Gemini, and modern web technologies.
